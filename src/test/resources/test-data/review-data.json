@@ -1,0 +1,16 @@
+{
+  "product1": {
+    "name": "Men Tshirt",
+    "price": "Rs. 400",
+    "quantity": "1",
+    "total": "Rs. 400"
+  },
+  "reviewProduct": {
+    "name": "Ahmed",
+    "email": "Ahmed@gmail.com",
+    "reviewText": "Thank you for this great product"
+  },
+  "messages": {
+    "successfulMsg": "Thank you for your review."
+  }
+}

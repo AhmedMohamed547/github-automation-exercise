@@ -1,0 +1,24 @@
+{
+  "product1": {
+    "name": "Men Tshirt",
+    "price": "Rs. 400",
+    "quantity": "1",
+    "total": "Rs. 400"
+  },
+  "searchedProduct": {
+    "name": "Blue Top",
+    "price": "Rs. 500",
+    "brand": "Polo",
+    "quantity": "1",
+    "total": "Rs. 500"
+  },
+  "messages": {
+    "cartAdded": "Your product has been added to cart."
+  },
+  "productDetails": {
+    "id": 1,
+    "name": "Blue Top",
+    "price": "[Rs. 500]",
+    "brand": "[Polo]"
+  }
+}
